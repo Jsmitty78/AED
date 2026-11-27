@@ -1,6 +1,10 @@
+<p align="right"><strong>English</strong> | <a href="README.ja.md">日本語</a></p>
+
 <div align="center">
 
 # AED Navi North Osaka
+
+**[Open the bilingual browser demo](https://jsmitty78.github.io/AED/)**
 
 **A bilingual, mobile-first AED finder for Ibaraki, Suita, and Takatsuki.**
 
@@ -75,7 +79,7 @@ The data model tests that every listed location has coordinates, source metadata
 ```bash
 git clone https://github.com/Jsmitty78/AED.git
 cd AED
-npm install
+npm ci
 npm run dev
 ```
 
